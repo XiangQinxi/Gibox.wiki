@@ -24,4 +24,6 @@
 #### 5.安装好后进入``MSYS2``文件夹的``mingw64/bin``文件夹中找到``python.exe``（文件地址：`.\Msys2\mingw64\bin\python.exe`），这就是绑定后的解释器。还可以在这个文件夹里找到Glade设计器的执行程序（文件地址：`.\Msys2\mingw64\bin\glade.exe`）
 
 #### 6.安装Gibox库。
->{pip绝对路径} + install {Gibox Wheel文件绝对路径}
+```python
+pip install gibox
+```
